@@ -191,10 +191,6 @@ zlib: 1.2.13.1-motley
 
 ### 效果展示
 
-![https://s1.ax1x.com/2023/06/25/pCNWta9.png](https://s1.ax1x.com/2023/06/25/pCNWta9.png)
-
-
-
 效果展示，在线地址：
 
 1. **备用地址**：
